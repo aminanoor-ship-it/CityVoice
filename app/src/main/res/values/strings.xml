@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CityVoice</string>
+    <string name="tagline">Community Problem Reporting</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_report">Report</string>
+    <string name="nav_my_reports">My Reports</string>
+    <string name="nav_notifications">Notifications</string>
+    <string name="nav_profile">Profile</string>
+    <string name="back">Back</string>
+
+    <!-- Login and registration -->
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Log in to report problems and follow their progress.</string>
+    <string name="email_or_phone">Email or phone number</string>
+    <string name="password">Password</string>
+    <string name="log_in">Log in</string>
+    <string name="logging_in">Logging in…</string>
+    <string name="create_account">Create an account</string>
+    <string name="register_title">Create your account</string>
+    <string name="full_name">Full name</string>
+    <string name="email">Email</string>
+    <string name="phone">Phone number</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="register">Register</string>
+    <string name="registering">Creating your account…</string>
+    <string name="registered">Your account is ready.</string>
+    <string name="error_login">The email, phone number or password is incorrect.</string>
+    <string name="error_required">This field is required.</string>
+    <string name="error_name">Enter your full name.</string>
+    <string name="error_email">Enter a valid email, for example name@example.com.</string>
+    <string name="error_email_taken">An account already uses this email.</string>
+    <string name="error_phone">Enter 7 to 15 digits, with an optional + at the start.</string>
+    <string name="error_phone_taken">An account already uses this phone number.</string>
+    <string name="error_password">Use at least 8 characters.</string>
+    <string name="error_password_match">The passwords do not match.</string>
+    <string name="error_save">This could not be saved. Please try again.</string>
+
+    <!-- Home -->
+    <string name="welcome_user">Welcome, %1$s</string>
+    <string name="home_subtitle">Here is how your reports are doing.</string>
+    <string name="your_reports">Your reports</string>
+    <string name="total_reports">Total reports</string>
+    <string name="pending">Pending</string>
+    <string name="under_review">Under Review</string>
+    <string name="in_progress">In Progress</string>
+    <string name="resolved">Resolved</string>
+    <string name="rejected">Rejected</string>
+    <string name="recent_community">Recent community reports</string>
+    <string name="community_note">Photos and addresses are shown only for your own reports.</string>
+    <string name="community_private">Only the person who sent this report can open it.</string>
+    <string name="no_community_reports">No reports yet. Be the first to report a problem.</string>
+
+    <!-- Report form -->
+    <string name="report_problem">Report a problem</string>
+    <string name="problem_title">Problem title</string>
+    <string name="problem_category">Problem category</string>
+    <string name="problem_description">Problem description</string>
+    <string name="photo">Photo</string>
+    <string name="photo_optional">Photo (optional)</string>
+    <string name="gallery">Gallery</string>
+    <string name="camera">Camera</string>
+    <string name="remove_photo">Remove photo</string>
+    <string name="photo_saving">Preparing photo…</string>
+    <string name="photo_added">Photo added.</string>
+    <string name="error_photo">This photo could not be added. Try another one.</string>
+    <string name="error_no_camera">No camera app is available. Choose a photo from the gallery.</string>
+    <string name="camera_permission">Camera access is needed to take a photo. You can also use the gallery.</string>
+    <string name="location">Location</string>
+    <string name="address">Address or nearby landmark</string>
+    <string name="use_gps">Use my current location</string>
+    <string name="finding_location">Finding your location…</string>
+    <string name="coordinates">Latitude: %1$.6f\nLongitude: %2$.6f</string>
+    <string name="remove_gps">Remove GPS location</string>
+    <string name="location_permission">Location access is needed for this. You can also type the address.</string>
+    <string name="location_disabled">Location is turned off on this phone.</string>
+    <string name="location_unavailable">Your location could not be found. Type the address instead.</string>
+    <string name="settings">Settings</string>
+    <string name="submit_report">Submit report</string>
+    <string name="report_submitted">Report submitted.</string>
+    <string name="error_title">Enter a title of at least 5 characters.</string>
+    <string name="error_category">Choose a category.</string>
+    <string name="error_description">Describe the problem in at least 10 characters.</string>
+    <string name="error_location">Type an address or use your current location.</string>
+    <string name="error_form">Please correct the highlighted fields.</string>
+
+    <!-- Report lists -->
+    <string name="my_reports">My reports</string>
+    <string name="search_reports">Search reports</string>
+    <string name="all">All</string>
+    <string name="no_my_reports">You have not sent any reports yet.</string>
+    <string name="no_matching_reports">No reports match your search or filters.</string>
+    <string name="photo_of_report">Photo for %1$s</string>
+    <string name="reported_by">Reported by %1$s</string>
+
+    <!-- Report details -->
+    <string name="report_details">Report details</string>
+    <string name="description">Description</string>
+    <string name="category">Category</string>
+    <string name="submitted_on">Submitted on</string>
+    <string name="status_history">Status history</string>
+    <string name="history_submitted">Report submitted</string>
+    <string name="history_response">Response added</string>
+    <string name="history_change">%1$s → %2$s</string>
+    <string name="city_response">City response: %1$s</string>
+    <string name="tap_photo">Tap the photo to enlarge it</string>
+    <string name="report_not_found">This report is not available.</string>
+
+    <!-- Notifications -->
+    <string name="notifications">Notifications</string>
+    <string name="mark_all_read">Mark all as read</string>
+    <string name="all_marked_read">All notifications are marked as read.</string>
+    <string name="no_notifications">No notifications yet. You will see updates about your reports here.</string>
+    <string name="unread">Unread</string>
+    <string name="notification_received">Your report “%1$s” has been received.</string>
+    <string name="notification_pending">Your report “%1$s” is pending again.</string>
+    <string name="notification_under_review">Your report “%1$s” is being reviewed.</string>
+    <string name="notification_in_progress">Your report “%1$s” is in progress.</string>
+    <string name="notification_resolved">Your report “%1$s” has been resolved.</string>
+    <string name="notification_rejected">Your report “%1$s” was not accepted. Open it to see why.</string>
+    <string name="notification_response">The city responded to your report “%1$s”.</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="profile_information">Profile information</string>
+    <string name="account_type">Account type</string>
+    <string name="citizen">Citizen</string>
+    <string name="reports_sent">Reports sent</string>
+    <string name="edit_profile">Edit profile</string>
+    <string name="log_out">Log out</string>
+    <string name="log_out_question">Log out of CityVoice?</string>
+    <string name="cancel">Cancel</string>
+    <string name="change_password">Change password (optional)</string>
+    <string name="current_password">Current password</string>
+    <string name="new_password">New password</string>
+    <string name="confirm_new_password">Confirm new password</string>
+    <string name="error_current_password">The current password is incorrect.</string>
+    <string name="save_changes">Save changes</string>
+    <string name="saving">Saving…</string>
+    <string name="profile_saved">Your profile was updated.</string>
+
+    <!-- Administrator -->
+    <string name="admin_dashboard">Admin dashboard</string>
+    <string name="admin_welcome">Signed in as %1$s</string>
+    <string name="report_statistics">Report statistics</string>
+    <string name="reports_by_category">Reports by category</string>
+    <string name="view_all_reports">View all reports</string>
+    <string name="latest_reports">Latest reports</string>
+    <string name="all_reports">All reports</string>
+    <string name="search_all_reports">Search title, address or report number</string>
+    <string name="status">Status</string>
+    <string name="all_categories">All categories</string>
+    <string name="all_statuses">All statuses</string>
+    <plurals name="reports_found">
+        <item quantity="one">%1$d report</item>
+        <item quantity="other">%1$d reports</item>
+    </plurals>
+    <string name="manage_report">Manage report</string>
+    <string name="admin_response">Administrative response</string>
+    <string name="save_update">Save update</string>
+    <string name="error_no_change">Choose a different status or write a response.</string>
+    <string name="report_updated">Report updated. The citizen has been notified in the app.</string>
+</resources>
